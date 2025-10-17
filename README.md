@@ -2,7 +2,7 @@
 
 
 
-## Generative AI | VoltAgent Framework 🚀🚀🚀
+## Generative AI | Volt Agent Framework 🚀🚀🚀
 VoltAgent is an open-source TypeScript framework that acts as this essential toolkit. It simplifies the development of AI agent applications by providing modular building blocks, standardized patterns, and abstractions. Whether you're creating chatbots, virtual assistants, automated workflows, or complex multi-agent systems, VoltAgent handles the underlying complexity, allowing you to focus on defining your agents' capabilities and logic.
 
 
