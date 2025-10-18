@@ -1,7 +1,6 @@
 ![vercel-ai-demo-with-agentid](https://github.com/user-attachments/assets/43187c81-1549-44e2-806f-1f0533cf4071)
 
 
-
 ## Generative AI | Volt Agent Framework 🚀🚀🚀
 VoltAgent is an open-source TypeScript framework that acts as this essential toolkit. It simplifies the development of AI agent applications by providing modular building blocks, standardized patterns, and abstractions. Whether you're creating chatbots, virtual assistants, automated workflows, or complex multi-agent systems, VoltAgent handles the underlying complexity, allowing you to focus on defining your agents' capabilities and logic.
 
